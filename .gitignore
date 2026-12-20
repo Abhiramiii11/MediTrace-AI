@@ -151,6 +151,11 @@ vite.config.ts.timestamp-*
 # Turbo Repo (https://turborepo.dev/)
 .turbo
 
+# MediTrace AI local data
+.meditrace-prod-db.json
+.meditrace-server-state.json
+uploads/
+
 # Nx (https://nx.dev/)
 .nx/cache
 .nx/workspace-data
